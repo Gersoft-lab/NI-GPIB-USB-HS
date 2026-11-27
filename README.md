@@ -128,6 +128,8 @@ write-up for the mechanism.
   that provided a healthy, reproducible test drive
 - **Frank Mori Hess** and the [linux-gpib](https://linux-gpib.sourceforge.io/)
   maintainers
+- The **[HP Computer Museum](https://www.hpmuseum.net/)** — for the HP 9133XV user and
+  service manuals, used to set up the test drive
 
 ## License
 
